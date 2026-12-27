@@ -57,7 +57,66 @@ The distinction also matters in the opposite direction: a command, title, or wri
 
 See [Constraint Architecture](https://github.com/muritane/constraint_architecture) and [Counterfactual Support Removal](https://github.com/muritane/counterfactual_support_removal) for the distinction between declared authority, implemented causal paths, and demonstrated support relevance.
 
-## 3. Manufacturing an additional dependency
+## 3. The causal boundary of authority
+
+Gravity has no deserters. Thermodynamics has no traitors. Oxygen does not punish disloyalty.
+
+Terms such as *betrayer*, *deserter*, *renegade*, *apostate*, and *insubordinate* refer to deviations from expectations, commitments, memberships, or prescribed conduct. They do not identify violations of physical law. Their normative applicability requires separate justification: abandoning a freely undertaken obligation is not necessarily equivalent to rejecting an imposed demand.
+
+Three distinct propositions must be preserved:
+
+| Layer | Proposition |
+|---|---|
+| Physical feasibility | An operation is realizable or unavailable under specified physical conditions. |
+| Implemented prohibition | An arrangement restricts an operation through rules, barriers, incentives, or sanctions. |
+| Normative evaluation | An operation is classified as permissible, wrongful, loyal, or disloyal under some criterion. |
+
+These layers interact, but none can simply be substituted for another. An implemented prohibition can physically prevent an operation under particular conditions; its effectiveness does not make the prohibition a universal law of nature.
+
+### Nonconformance and enforcement
+
+```mermaid
+flowchart LR
+    E["Expected behavior"] --> C["Comparison"]
+    A["Actual behavior"] --> C
+    C --> D["Detected deviation"]
+    D --> J["Normative attribution"]
+    J --> I["Possible enforcement intervention"]
+    R["Resources and infrastructure"] --> I
+    I --> A
+```
+
+The detection of a deviation and its interpretation as betrayal are separate operations. Enforcement introduces further causal paths and support requirements. Where continued intervention is necessary to prevent an otherwise feasible action, the desired conformance is contingent on the implementation of that intervention.
+
+This is not a claim that all rules require continuous policing. A physical barrier, an internalized commitment, or a stable incentive arrangement may maintain a constraint without contemporaneous intervention. Nor does the mere existence of enforcement prove that every prohibited action is currently feasible.
+
+Physical laws, in contrast, describe regularities or constraints in nature; they do not issue commands or require allegiance. An aircraft does not betray gravity by flying. It realizes flight through additional physical interactions. An apparent violation of an established physical theory may instead reveal an incomplete theory, an incorrect measurement, or an overlooked interaction.
+
+### Local leverage and claims of absolute power
+
+A participant who must obtain resources, transmit instructions, secure cooperation, or prevent alternative execution paths exhibits particular support requirements. These requirements are evidence about the scope of its realized capabilities, not proof of intrinsic inferiority.
+
+If a hypothetical entity had unrestricted control over every condition relevant to an objective, it would not need to obtain local leverage to realize that objective. It might still choose to communicate or cooperate. The distinction is between an optional action and a necessary support condition.
+
+Claims of supernatural or absolute power do not establish such capabilities. They require independently assessable evidence; physical injury or coercive testing is neither necessary nor justified. The conceptual argument does not depend on resolving theological accounts of omnipotence.
+
+The diagnostic question is therefore not whether an authority describes itself as absolute, but which operations cease to be realizable when its particular support paths are removed. A title cannot substitute for a missing causal mechanism.
+
+### Observable boundaries
+
+| Observed operation | Candidate dependency to investigate |
+|---|---|
+| Demand for recognition | Externally generated evaluation |
+| Punishment of dissent | Effective enforcement and sanctioning capacity |
+| Restriction of knowledge | Continued exclusivity of a capability |
+| Prevention of exit | Continued participation or lack of substitutes |
+| Resistance to technological diffusion | Persistence of a particular constraint regime |
+
+These observations do not uniquely identify motivations or establish that a restriction is unjustified. Safety, legitimate obligations, coordination, and other objectives can explain similar behavior. Compare counterfactual support conditions and competing explanations before attributing status-preserving intent.
+
+**Physical constraints do not require obedience. Prescribed constraints require implementation.** Treating a contingent control arrangement as fundamental necessity conceals the causal paths that sustain it.
+
+## 4. Manufacturing an additional dependency
 
 Consider an interaction whose initial purpose is to obtain a service, information, or material resource.
 
@@ -91,7 +150,7 @@ These are **endogenous dependencies**: requirements generated by the chosen orga
 
 The acquired control capability may increase A's overall range of action, so this is not a theorem that every act of control reduces autonomy. It is a distinction between the capability gained and the conditions required to keep it. A participant can gain local power while acquiring an expensive new maintenance obligation.
 
-## 4. A control policy can become part of the controlled system
+## 5. A control policy can become part of the controlled system
 
 Not every chain requires continuous external enforcement.
 
@@ -112,7 +171,7 @@ A freely revisable commitment, a mutually agreed coordination rule, and a coerci
 
 The task is to recover those distinctions. Do not infer mental states from a label or from compliance alone.
 
-## 5. The controller executes a maintenance policy too
+## 6. The controller executes a maintenance policy too
 
 Once a position requires continued submission, the behavior of the controller can also become organized around the same requirement.
 
@@ -136,7 +195,7 @@ The phrase *slaves of hierarchy* identifies this possibility of reciprocal entan
 
 The critical distinction is between causal embeddedness and symmetry of power. The strings can constrain their endpoints in very different ways. A controller may have excellent substitutes, more resources, and vastly greater exit options than a controlled participant. These differences should be measured, not hidden behind the metaphor.
 
-## 6. The cost of maintaining a desired ordering
+## 7. The cost of maintaining a desired ordering
 
 A hierarchy maintained through implemented policies has costs. Its participants may expend time, attention, biological energy, computational capacity, money, labor, and communication bandwidth.
 
@@ -163,7 +222,7 @@ An ordering can perform useful work: resolve contention, coordinate responses, p
 
 This follows the [Connectivity Architecture](https://github.com/muritane/connectivity_architecture), which treats the maintenance of communication paths as a finite resource-allocation problem.
 
-## 7. A local rank cannot be carried into an arbitrary environment
+## 8. A local rank cannot be carried into an arbitrary environment
 
 Being an excellent swimmer does not make swimming executable in the absence of a suitable medium. Skills can remain stored while the supporting conditions for their execution disappear.
 
@@ -183,7 +242,7 @@ local advantage → global status claim
 
 The limitation is not reduction or abstraction as such. It is the omission of dimensions that change the validity of the conclusion or the executability of the capability. Context, substitution, resilience, adaptability, and reversibility may become load-bearing distinctions.
 
-## 8. Capability diffusion exposes conformance-dependent positions
+## 9. Capability diffusion exposes conformance-dependent positions
 
 The myth of Prometheus supplies an evocative image: a capability associated with exclusive control becomes available to a wider population. The myth is a metaphor here, not evidence for a historical mechanism.
 
@@ -201,7 +260,7 @@ These findings justify studying task-specific shifts in capability; neither esta
 
 The empirical question is whether a particular restriction is explained by an independently relevant operational risk, or whether the preservation of exclusive position is an additional objective. These alternatives can coexist.
 
-## 9. Debugging the hierarchy
+## 10. Debugging the hierarchy
 
 A request for cooperation is not inherently a declaration of inferiority. A rejection is not inherently humiliation. The restoration of a particular connection is not inherently necessary for an agent to continue operating.
 
@@ -227,7 +286,7 @@ The method is to:
 
 [Diagnostic Resolution](https://github.com/muritane/diagnostic-resolution) supplies the broader distinction-preserving methodology. [Cross-Layer Invariant Distinction Mapping](https://github.com/muritane/cross_layer_invariant_distinction_mapping) explains how to transfer structural models while respecting their validity boundaries.
 
-## 10. From structural claims to empirical research
+## 11. From structural claims to empirical research
 
 This framework overlaps established research rather than inventing an entirely new vocabulary. Richard M. Emerson's [Power-Dependence Relations (1962)](https://doi.org/10.2307/2089716) treats social power as relational and connects it to dependency. Kelman's work distinguishes forms of social influence, and [Steindl et al. (2015)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4675534/) review evidence and theory concerning reactions to threats to freedom. These are starting points for comparison, not proof of the complete synthesis proposed here.
 
@@ -244,7 +303,7 @@ Where possible, use explicit contexts, preregistered predictions, longitudinal o
 
 The repository does not offer a universal diagnostic label for people. It proposes a way to inspect organizations and relations, including the evaluator itself.
 
-## 11. The alternative is not the abolition of coordination
+## 12. The alternative is not the abolition of coordination
 
 A distributed system still needs interfaces, access policies, and mechanisms for resolving real interference. A legitimate hierarchy may establish scoped responsibilities without assigning global worth or demanding deference outside that scope.
 
@@ -262,7 +321,7 @@ An alternative design can prioritize:
 
 None of these choices requires pretending that dependencies, differences in capabilities, vulnerability, or conflicting interests disappear.
 
-## 12. Reflexivity: the title is part of the investigation
+## 13. Reflexivity: the title is part of the investigation
 
 The name *Slaves of Hierarchy* is itself a representation chosen to attract attention through familiar associations. A provocative label may draw readers toward an investigation; it may also collapse distinctions, evoke distress, or invite hostility toward people rather than examination of mechanisms.
 
