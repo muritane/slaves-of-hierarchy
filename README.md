@@ -278,6 +278,20 @@ A diagnostic comparison should hold task, scope and horizon explicit: what contr
 
 See [Orientation Literacy](https://github.com/muritane/constraint_grammar_discovery/blob/main/docs/20_regimes_literacies/orientation_literacy.md), [Distribution of Optionality](https://github.com/muritane/causal-optionality/blob/main/docs/distribution-of-optionality.md), and [Computational Cultivation](https://github.com/muritane/computational-cultivation).
 
+### Inversion of epistemic dependence
+
+An exclusive map or access path can sometimes sustain conditional exchange without demonstrating the map's comparative quality: a participant who needs that path and lacks alternatives may have to negotiate with its controller. If effective alternatives become available, the previously sufficient contrast (holder versus non-holder) may cease to explain the value of the service.
+
+The holder may then require an organization capable of comparing their retained representations with newer representations, current observations, and the wider context. Their original map may be intact, yet the ability to determine its present significance may be distributed elsewhere. This is a conditional shift in epistemic dependency, not necessarily a reversal of material leverage or legal authority.
+
+The new resolution capability is not necessarily a single person. It may consist of public records, specialists, AI-assisted retrieval, existing test and measurement mechanisms, and shared verification work. Its own access, accuracy, and costs are open questions. An incumbent may acquire or compose those capabilities, cooperate with other participants, specialize in an unchanged useful region, or choose not to pursue the old position.
+
+A scarce evaluator could itself become a new intermediary. Replacing an exclusive map holder with a party that exclusively decides which maps are admissible can relocate the dependency without removing it. The relevance of the evaluator's references and authority still requires separate examination.
+
+The conditional exchange of information for resources or service does not justify coercion, demands for intimacy, or deference. The research question is not whether the former controller must now beg or submit, but which support relations change and whether participants have viable alternatives. Do not equate requests for assistance with inferiority or infer actual motives from a modeled dependency.
+
+See [Orientation Literacy](https://github.com/muritane/constraint_grammar_discovery/blob/main/docs/20_regimes_literacies/orientation_literacy.md), [Reference-Dependent Evaluation](https://github.com/muritane/reference-dependent-evaluation), and [Verification Burdens](https://github.com/muritane/coupled-learning-economics/blob/main/docs/verification-burdens.md).
+
 ## 10. Debugging the hierarchy
 
 A request for cooperation is not inherently a declaration of inferiority. A rejection is not inherently humiliation. The restoration of a particular connection is not inherently necessary for an agent to continue operating.
