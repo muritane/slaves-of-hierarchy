@@ -260,6 +260,24 @@ These findings justify studying task-specific shifts in capability; neither esta
 
 The empirical question is whether a particular restriction is explained by an independently relevant operational risk, or whether the preservation of exclusive position is an additional objective. These alternatives can coexist.
 
+### Familiar terrain, capability acquisition, and bypass
+
+A position or rank can be supported by restricted exposure to a terrain, knowledge of procedures, resource access, recognition, and delegated operations. The cost of acquiring that knowledge in the past does not establish its scarcity now. An incumbent may retain the same map and operational capability while new participants independently acquire relevant distinctions or new routes become available.
+
+An institution can cultivate a capability intending it to be used in a particular jurisdiction. The capability may also support investigation of that jurisdiction and discovery of alternative relationships. For example, proficiency in resolving unfamiliar problems may transfer to examining the institution's assumptions, support conditions, and alternatives. Transfer is not guaranteed. Repeated difficulty can deplete resources rather than cultivate them. An observed low rank establishes neither a participant's intrinsic ability nor the limit or rate of future acquisition.
+
+The structural tension is conditional: if the position depends on others remaining unable to perform, understand, demonstrate, or independently access an operation, successful cultivation may reduce that dependence. An organization oriented toward cooperative execution may benefit from the same development. Skill acquisition does not by itself establish actual access or an obligation to share a resource.
+
+Distinguish displacement (another participant occupies the established role), substitution (an equivalent operation is available elsewhere), and bypass (the existing role is no longer a necessary intermediary for the relevant outcome). The incumbent need not lose a local title or be displaced for the local arrangement to lose external relevance. Maintaining local rules can preserve local compliance without establishing that those rules are necessary outside the arrangement.
+
+Feedback that a familiar map's wider jurisdiction has changed differs from ordinary corrective feedback inside that map. The material consequences of a lost role, the cost of reopening old assumptions, and an evaluation of personal status are distinct. A maintenance policy may become more restrictive, adapt to new conditions, or continue with a narrower scope. Do not infer motives or emotional responses merely from the structure of the role or from any particular restriction.
+
+Teaching literacy, physical skill, or procedural competence does not intrinsically secure continued exclusive control over its applications. Historical slavery involves distinct coercive, legal, material, and violent institutions; the limited structural analogy is the difference between an individual's capability and organized control of access. It does not establish equivalence with contemporary institutions or a universal progression from physical to institutional control.
+
+A diagnostic comparison should hold task, scope and horizon explicit: what contribution remains useful when alternatives become accessible, what depended on exclusivity, what restrictions are independently justified, and where has dependence merely moved? The aim is not to reverse the hierarchy or rank persons. It is to distinguish the relational position from the actual capability and evaluate the maintenance policy separately.
+
+See [Orientation Literacy](https://github.com/muritane/constraint_grammar_discovery/blob/main/docs/20_regimes_literacies/orientation_literacy.md), [Distribution of Optionality](https://github.com/muritane/causal-optionality/blob/main/docs/distribution-of-optionality.md), and [Computational Cultivation](https://github.com/muritane/computational-cultivation).
+
 ## 10. Debugging the hierarchy
 
 A request for cooperation is not inherently a declaration of inferiority. A rejection is not inherently humiliation. The restoration of a particular connection is not inherently necessary for an agent to continue operating.
